@@ -6,7 +6,7 @@ you=str(input("\nEnter stone , paper or scissor : "))
 
 if(computer==you):
     print(f"\nComputer Choosed : {computer} \nYou choosed : {you}")
-    print("\nSo , It's a draw...")
+    print("\nSo , It's a draw...!")
     
 elif(computer=="stone" and you=="paper"):
     print(f"\nComputer Choosed : {computer} \nYou choosed : {you}")
